@@ -1,0 +1,88 @@
+@import "tailwindcss";
+@tailwind utilities;
+
+
+
+
+/* @theme {
+  --color-primary: red;
+  --font-primary: 'Poppins', sans-serif;
+
+} */
+
+/* @layer components{
+  .btn-primary {
+    @apply bg-primary text-white font-bold py-2 px-4 rounded;
+    &:hover {
+      @apply bg-blue-700;
+    }
+  }
+} */
+
+/* @keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
+}
+.animate-marquee {
+  display: flex;
+  gap: 2rem;
+  animation: marquee 10s linear infinite;
+} */
+/* @theme{
+  'xl2': { 'max': '1300px' }, 
+} */
+      
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+
+/* @keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  flex-wrap: nowrap;
+  animation: marquee 10s linear infinite; 
+}
+
+.group:hover .animate-marquee {
+  animation-play-state: paused; 
+} */
+
+@keyframes vertical-scroll {
+  0% {
+    transform: translateY(0%);
+  }
+  100% {
+    transform: translateY(-50%);
+  }
+}
+
+.animate-vertical-scroll {
+  animation: vertical-scroll 20s linear infinite;
+}
+
+/* Pause animation on hover */
+.group:hover .animate-vertical-scroll {
+  animation-play-state: paused;
+}
+
+
+       
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+
